@@ -11,3 +11,8 @@ Build a Python simulation modeling twin relativistic astrophysical jets (such as
 - Core special relativity formulas (Lorentz factor, Doppler factor, apparent transverse speed)
 - Parameter sweeps across jet speed and viewing angle
 - Visualizations and summary comparisons
+
+## Core Variables & Progress So Far
+- `beta = v/c`: Jet speed as a fraction of the speed of light (for example, `0.9` means 90% of light speed).
+- `gamma = 1 / sqrt(1 - beta^2)`: Lorentz factor, which measures how strongly special relativity affects high-speed motion.
+- **Progress (Dec 1, 2026):** Completed Kaggle lessons on lists and loops, and tested a first Python function and loop for the Lorentz factor (`gamma`).
