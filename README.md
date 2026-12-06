@@ -13,12 +13,17 @@ Build a Python simulation modeling twin relativistic astrophysical jets (such as
 - Visualizations and summary comparisons
 
 ## Core Variables
-- `beta = v/c`: Jet speed as a fraction of the speed of light (for example, `0.9` means 90% of light speed).
-- `gamma = 1 / sqrt(1 - beta^2)`: Lorentz factor, which measures how strongly special relativity affects high-speed motion.
-- `theta`: Viewing angle (in degrees) between the approaching jet and the observer's line of sight (`180 - theta` for the receding jet).
-- `delta = 1 / (gamma * (1 - beta * cos(theta)))`: Relativistic Doppler factor, which controls frequency shift and relativistic beaming intensity.
-- `beta_app = (beta * sin(theta)) / (1 - beta * cos(theta))`: Apparent transverse speed across the sky in units of `c`.
+- `β = v/c`: Jet speed as a fraction of the speed of light (for example, `0.9` means 90% of light speed).
+- `γ = 1 / √(1 - β²)`: Lorentz factor, which measures how strongly special relativity affects high-speed motion.
+- `θ`: Viewing angle (in degrees) between the approaching jet and the observer's line of sight (`180 - θ` for the receding jet).
+- `delta = 1 / γ(1 - βcosθ)`: Relativistic Doppler factor, which controls frequency shift and relativistic beaming intensity.
+- `βₐₚₚ = (βsinθ) / (1 - βcosθ)`: Apparent transverse speed across the sky in units of `c`.
 
 ## Progress So Far
-- **Dec 1, 2026:** Completed Kaggle lessons on lists and loops, and tested a first Python function and loop for the Lorentz factor (`gamma`).
-- **Dec 5, 2026:** Implemented Python functions for the Doppler factor (`delta`) and apparent transverse speed (`beta_app`), modeled approaching vs. receding brightness ratios (`p = 2` and `p = 3`), and built `Matplotlib` & `NumPy` (`np.linspace`) visualizations comparing linear vs. logarithmic beaming scales and apparent speeds across multiple jet speeds (`beta = 0.7, 0.9, 0.95`).
+- **Dec 1, 2026:** Completed Kaggle lessons on lists and loops, and tested a first Python function and loop for the Lorentz factor (`γ`).
+- **Dec 5, 2026:** Implemented Python functions for the Doppler factor (`delta`) and apparent transverse speed (`βₐₚₚ`), modeled approaching vs. receding brightness ratios (`p = 2` and `p = 3`), and built `Matplotlib` & `NumPy` (`np.linspace`) visualizations comparing linear vs. logarithmic beaming scales and apparent speeds across multiple jet speeds (`β = 0.7, 0.9, 0.95`).
+- **Dec 6, 2026:** Numerically located the peak apparent superluminal speed and angle across fine angular grids, verified results against the analytical expressions (cosθₘₐₓ = β, sinθₘₐₓ = 1/γ, and βₐₚₚ,ₘₐₓ = γβ), plotted the peak directly on the curve, and added a formatted summary table comparing apparent speed, approaching Doppler factor, and brightness ratios across viewing angles.
+  
+## Key Takeaways
+- **Peak Apparent Superluminal Motion:** Apparent transverse speed is not monotonic with viewing angle θ. It rises from zero at θ = 0°, reaches a maximum when cosθₘₐₓ = β (equivalently sinθₘₐₓ = 1/γ), and peaks at βₐₚₚ,ₘₐₓ = γβ. For β = 0.95, the numerical grid search (`18.23°`, `3.0424c`) closely matches the analytical peak (`18.19°`, `3.0424c`).
+- **Strong Angular & Beaming Sensitivity:** At β = 0.95, smaller viewing angles produce much stronger relativistic beaming and brightness asymmetry between approaching and receding jets (e.g., at 10°, βₐₚₚ = 2.56c, δₐₚₚ = 4.85, and the p = 3 brightness ratio reaches `27108.6`, falling to `1.57c`, `0.59`, and `22.2` at 60°).
