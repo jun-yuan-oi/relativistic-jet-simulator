@@ -23,7 +23,13 @@ Build a Python simulation modeling twin relativistic astrophysical jets (such as
 - **Dec 1, 2026:** Completed Kaggle lessons on lists and loops, and tested a first Python function and loop for the Lorentz factor (`γ`).
 - **Dec 5, 2026:** Implemented Python functions for the Doppler factor (`delta`) and apparent transverse speed (`βₐₚₚ`), modeled approaching vs. receding brightness ratios (`p = 2` and `p = 3`), and built `Matplotlib` & `NumPy` (`np.linspace`) visualizations comparing linear vs. logarithmic beaming scales and apparent speeds across multiple jet speeds (`β = 0.7, 0.9, 0.95`).
 - **Dec 6, 2026:** Numerically located the peak apparent superluminal speed and angle across fine angular grids, verified results against the analytical expressions (cosθₘₐₓ = β, sinθₘₐₓ = 1/γ, and βₐₚₚ,ₘₐₓ = γβ), plotted the peak directly on the curve, and added a formatted summary table comparing apparent speed, approaching Doppler factor, and brightness ratios across viewing angles.
+- **Dec 7, 2026:** Organized core relativity functions with boundary-angle checks (`0°`, `90°`, `180°`), and vectorized angle sweeps and peak detection using `NumPy` (`np.linspace` and `np.argmax`).
   
 ## Key Takeaways
 - **Peak Apparent Superluminal Motion:** Apparent transverse speed is not monotonic with viewing angle θ. It rises from zero at θ = 0°, reaches a maximum when cosθₘₐₓ = β (equivalently sinθₘₐₓ = 1/γ), and peaks at βₐₚₚ,ₘₐₓ = γβ. For β = 0.95, the numerical grid search (`18.23°`, `3.0424c`) closely matches the analytical peak (`18.19°`, `3.0424c`).
 - **Strong Angular & Beaming Sensitivity:** At β = 0.95, smaller viewing angles produce much stronger relativistic beaming and brightness asymmetry between approaching and receding jets (e.g., at 10°, βₐₚₚ = 2.56c, δₐₚₚ = 4.85, and the p = 3 brightness ratio reaches `27108.6`, falling to `1.57c`, `0.59`, and `22.2` at 60°).
+
+## Repository Structure & How to Run
+* **`lorentz-factor-jet-setup.ipynb`**: Main Kaggle notebook containing the core special relativity functions, `NumPy` parameter sweeps, analytical peak verification, and `Matplotlib` visualizations.
+* **Requirements**: Python 3 with `numpy` and `matplotlib` .Standard `math` library is also used.
+* **How to Run**: Open the `.ipynb` file in Kaggle Notebooks/ Google Colab/ a local Jupyter environment and run the cells sequentially from top to bottom.
