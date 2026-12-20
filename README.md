@@ -34,6 +34,6 @@ Create a Python-based model to demonstrate the relativistic effects known as **D
 
 ## Repository Structure & How to Run
 - `relativistic-jet-simulation.ipynb`: Overview, constraints, Markdown summary, and simulations with NumPy and Matplotlib that highlight the effects of changing parameters, superluminal viewing angle intervals, and comparison of various jet speed parameters.
-- `relativistic-jet-simulation-draft-only.ipynb`: An exploratory notebook. This notebook keeps all early tests, including those where the jet speed parameter was varying and scalar calculations were used. 
+- `relativistic-jet-simulation-draft.ipynb`: An exploratory notebook. This notebook keeps all early tests, including those where the jet speed parameter was varying and scalar calculations were used. 
 - **Requirements:** Python 3, `numpy`, and `matplotlib` (including `math` module). 
 - **How to Run:** To open the simulation in your notebook, just launch `relativistic-jet-simulation.ipynb` using Jupyter, Google Colab, or Kaggle Notebooks, and then simply hit "Run" in all of the cells.
