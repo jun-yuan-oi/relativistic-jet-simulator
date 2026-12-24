@@ -30,10 +30,10 @@ Create a Python-based model to demonstrate the relativistic effects known as **D
   
 ## Key Takeaways
 - **Peak Apparent Superluminal Motion:** Viewing angle (θ) is not proportional to apparent transverse speed. Transverse speed is 0 at θ = 0, peaks at `βₐₚₚ,ₘₐₓ = γβ`, where `cosθₘₐₓ = β`. Our numerical simulations for β = `0.95` show a close approximation (`θ = 18.23°`) and (`βₐₚₚ,ₘₐₓ = 3.0424c`). These agree with the analytical solution.
-- **Strong Angular & Beaming Sensitivity:** Small β values of relativistic jet speeds lead to dramatic jet asymmetry with strong relativistic beaming. With a smaller viewing angle (10°) at β = `0.95`, `βₐₚₚ=2.56`, `δₐₚₚ = 4.85`, and the brightness ratio with p = `3` becomes `27108.6`. As we increase the viewing angle to `60°`, `βₐₚₚ=1.57`, `δₐₚₚ = 0.59` and the brightness ratio decreases significantly to `22.2`.
-
+- **Strong Speed & Angle Effect on Brightness:** Faster jets produce much sharper brightness gaps between twin jets. At 0.95c and p=3, the approaching-to-receding ratio drops from 27,108.6 at 10° to 22.2 at 60°, and jumps from 27 at 0.5c to 7,880,599 at 0.99c.
+  
 ## Repository Structure & How to Run
 - `relativistic-jet-simulation.ipynb`: Overview, constraints, Markdown summary, and simulations with NumPy and Matplotlib that highlight the effects of changing parameters, superluminal viewing angle intervals, and comparison of various jet speed parameters.
 - `relativistic-jet-simulation-draft.ipynb`: An exploratory notebook. This notebook keeps all early tests, including those where the jet speed parameter was varying and scalar calculations were used. 
-- **Requirements:** Python 3, `numpy`, and `matplotlib` (including `math` module). 
+- **Requirements:** Python 3 (with built-in `math` module), `numpy`, and `matplotlib`.
 - **How to Run:** To open the simulation in your notebook, just launch `relativistic-jet-simulation.ipynb` using Jupyter, Google Colab, or Kaggle Notebooks, and then simply hit "Run" in all of the cells.
